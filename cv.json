@@ -86,8 +86,8 @@
         "text_zh": "评估测量误差对检测时点的影响，并在真实队列中检验合成数据训练的筛查模型。"
       },
       {
-        "text": "He has a paper under review at Horticulture Research and another submitted to iMetaOmics. His conference papers are published or submitted in the main tracks of ICIC, CITSC, ABCM, AAAI, and ICLR. He welcomes discussion on shared research interests.",
-        "text_zh": "一篇论文正在 Horticulture Research 接受评审，另一篇已投至 iMetaOmics。会议论文在 ICIC、CITSC、ABCM、AAAI、ICLR 等主会上发表或在审。欢迎就共同感兴趣的课题交流探讨。"
+        "text": "He has two papers under review, one at Horticulture Research and one at iMetaOmics. His conference papers are published or submitted in the main tracks of ICIC, CITSC, ABCM, AAAI, and ICLR. He welcomes discussion on shared research interests.",
+        "text_zh": "两篇论文分别在 Horticulture Research 和 iMetaOmics 接受评审。会议论文在 ICIC、CITSC、ABCM、AAAI、ICLR 等主会上发表或在审。欢迎就共同感兴趣的课题交流探讨。"
       }
     ]
   },
@@ -256,11 +256,14 @@
           ]
         },
         {
-          "title": "TRIDENT: a three-stage cascade for orthogonal feature deconfounding and dynamic ligand discovery",
-          "status": "2026 · iMetaOmics · Submitted · Co-first author",
+          "title": "Wild tomato drought plasticity and Serendipita indica priming prioritize ribulose-5-phosphate 3-epimerase for natural-product targeting",
+          "status": "2026 · iMetaOmics · Under review · Co-first author",
           "authors": [
             "Mingyu Bian",
             "Yiquan Wang",
+            "Liqiong Xie",
+            "Dongliang Guo",
+            "Tieliu Shi",
             "Kai Wei"
           ]
         },
