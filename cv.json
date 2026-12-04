@@ -80,10 +80,10 @@
         "text_zh": "将预测目标间的依赖和组分比例的总和约束纳入模型，考察其对预测与解释的作用。"
       },
       {
-        "heading": "Direction 3 · Prediction and Decision-Making under Uncertainty",
-        "heading_zh": "方向三 · 不确定性下的预测与决策",
-        "text": "He studies test timing and evaluates models trained on synthetic data in a real cohort.",
-        "text_zh": "评估测量误差对检测时点的影响，并在真实队列中检验合成数据训练的筛查模型。"
+        "heading": "Direction 3 · First-Principles Modeling in Interdisciplinary Science",
+        "heading_zh": "方向三 · 基于第一性原理的前沿交叉科学与建模",
+        "text": "He models how measurement error affects predictions and decisions.",
+        "text_zh": "从基本机制与约束出发建模，研究测量误差如何影响预测与决策。"
       },
       {
         "text": "He has two papers under review, one at Horticulture Research and one at iMetaOmics. His conference papers have appeared at ICIC, CITSC, and ABCM, with submissions to AAAI, ICLR, and CSCWD. He welcomes discussion on shared research interests.",
