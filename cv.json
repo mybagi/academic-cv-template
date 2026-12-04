@@ -86,8 +86,8 @@
         "text_zh": "评估测量误差对检测时点的影响，并在真实队列中检验合成数据训练的筛查模型。"
       },
       {
-        "text": "He has two papers under review, one at Horticulture Research and one at iMetaOmics. His conference papers are published or submitted in the main tracks of ICIC, CITSC, ABCM, AAAI, and ICLR. He welcomes discussion on shared research interests.",
-        "text_zh": "两篇论文分别在 Horticulture Research 和 iMetaOmics 接受评审。会议论文在 ICIC、CITSC、ABCM、AAAI、ICLR 等主会上发表或在审。欢迎就共同感兴趣的课题交流探讨。"
+        "text": "He has two papers under review, one at Horticulture Research and one at iMetaOmics. His conference papers have appeared at ICIC, CITSC, and ABCM, with submissions to AAAI, ICLR, and CSCWD. He welcomes discussion on shared research interests.",
+        "text_zh": "两篇论文分别在 Horticulture Research 和 iMetaOmics 接受评审。会议论文发表于 ICIC、CITSC 和 ABCM，另有论文投至 AAAI、ICLR 和 CSCWD。欢迎就共同感兴趣的课题交流探讨。"
       }
     ]
   },
@@ -201,7 +201,6 @@
       "title": "Publications and manuscripts",
       "title_zh": "论文与稿件",
       "kind": "publications",
-      "new_page": true,
       "entry_spacing": 1,
       "note": "† Equal contribution.",
       "items": [
@@ -242,6 +241,48 @@
             "Mingyu Bian",
             "Guanzhe Wang"
           ]
+        },
+        {
+          "title": "Signal-Gated Dual-Loss Shrinkage Curbs Overcorrection and Transfer Error in Scarce-Reference Compositional Calibration",
+          "authors": [
+            "Mingyu Bian",
+            "Xinyuan Yang",
+            "Jiahui Zhou",
+            "Zicong Ni"
+          ],
+          "status": "CSCWD 2027 · Submitted · First author"
+        },
+        {
+          "title": "Individualized Blood-Draw Timing for Noninvasive Prenatal Testing under Matched Waiting and Interval Censoring",
+          "authors": [
+            "Mingyu Bian",
+            "Xinyuan Yang",
+            "Jialiang Liu",
+            "Zixu Wang",
+            "Jiahui Zhou",
+            "Zicong Ni"
+          ],
+          "status": "CSCWD 2027 · Submitted · First author"
+        },
+        {
+          "title": "Origin Probes and Budget-Paired Audits Expose Transfer Failure and Negative Augmentation in Synthetic Clinical Tables",
+          "authors": [
+            "Mingyu Bian",
+            "Xinyuan Yang",
+            "Jiahui Zhou",
+            "Zicong Ni"
+          ],
+          "status": "CSCWD 2027 · Submitted · First author"
+        },
+        {
+          "title": "Sylvester-Adjoint Bilevel Covariance Learning and Spectral Complexity in Shared-Input Multi-Target Ridge Regression",
+          "authors": [
+            "Mingyu Bian",
+            "Xinyuan Yang",
+            "Jiahui Zhou",
+            "Zicong Ni"
+          ],
+          "status": "CSCWD 2027 · Submitted · First author"
         },
         {
           "title": "SVDKL: A dual-channel deep kernel framework unites structural-variation dosage and cis-regulatory topology for genomic prediction and network inference",
@@ -385,5 +426,10 @@
       "description_zh": "写诗，也品诗。随笔里，有走过一段路才懂得的事，也有寻常一刻的怦然心动。欢迎投稿，也把你的文字留在这里。",
       "qr_image": "assets/poetry-qr.jpg"
     }
-  ]
+  ],
+  "homepage_note": {
+    "text": "For more details, please visit my personal website",
+    "text_zh": "更多详细内容请访问个人主页",
+    "url": "https://mybian.cn/"
+  }
 }

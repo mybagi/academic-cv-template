@@ -266,6 +266,11 @@ def build_story(data, assets_dir=ROOT, *, language="en"):
     if accounts := data.get("wechat_accounts"):
         account_row = wechat_account_row(accounts, assets_dir, styles)
         story.append(heading(labels["wechat"], 5, 4, styles, [account_row]))
+    if homepage_note := data.get("homepage_note"):
+        story.append(Spacer(1, 5))
+        url = homepage_note["url"]
+        note = escape(homepage_note["text"]) + " " + linked_label(url, url)
+        story.append(paragraph(note, "detail", styles))
     if footer := data.get("closing_note"):
         story.append(Spacer(1, 6))
         story.append(paragraph(
