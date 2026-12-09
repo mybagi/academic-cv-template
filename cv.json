@@ -235,6 +235,16 @@
           ]
         },
         {
+          "title": "Discrete Backbone Elasticity and Curvature-Dependent Torsion Statistics in Proteins",
+          "status": "2026 · J. Phys. Chem. B · JCR Q2 (Biophysics, 2025) · CAS Tier 2 (Chemistry, 2025) · Revision in progress · Second author",
+          "authors": [
+            "Yiquan Wang",
+            "Mingyu Bian",
+            "Jiayuan Ma"
+          ],
+          "url": "https://arxiv.org/abs/2611.06363"
+        },
+        {
           "title": "Signal-Gated Dual-Loss Shrinkage Curbs Overcorrection and Transfer Error in Scarce-Reference Compositional Calibration",
           "authors": [
             "Mingyu Bian",
@@ -297,16 +307,6 @@
             "Tieliu Shi",
             "Kai Wei"
           ]
-        },
-        {
-          "title": "Discrete Backbone Elasticity and Curvature-Dependent Torsion Statistics in Proteins",
-          "status": "2026 · arXiv · Preprint · Second author",
-          "authors": [
-            "Yiquan Wang",
-            "Mingyu Bian",
-            "Jiayuan Ma"
-          ],
-          "url": "https://arxiv.org/abs/2611.06363"
         },
         {
           "title": "CoDA-Pipe: An Integrated Computational Pipeline for Classification and Interpretation of Compositional Data",
