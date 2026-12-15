@@ -45,9 +45,9 @@ STYLES = {
     "entry": ParagraphStyle("entry", fontName="CVBold", fontSize=10, leading=12.8, textColor=INK),
     "date": ParagraphStyle("date", alignment=TA_RIGHT, fontName="CV", fontSize=8.3, leading=12, textColor=MUTED),
     "detail": ParagraphStyle("detail", fontName="CV", fontSize=9.2, leading=11.8, textColor=TEXT),
-    "paper_title": ParagraphStyle("paper_title", fontName="CVBold", fontSize=9.8, leading=12.9, textColor=INK),
-    "paper_metadata": ParagraphStyle("paper_metadata", fontName="CV", fontSize=8.8, leading=12.2, textColor=MUTED),
-    "award": ParagraphStyle("award", fontName="CV", fontSize=8.65, leading=12.2, textColor=TEXT),
+    "paper_title": ParagraphStyle("paper_title", fontName="CVBold", fontSize=9.8, leading=12.3, textColor=INK),
+    "paper_metadata": ParagraphStyle("paper_metadata", fontName="CV", fontSize=8.8, leading=11.6, textColor=MUTED),
+    "award": ParagraphStyle("award", fontName="CV", fontSize=8.65, leading=11.6, textColor=TEXT),
 }
 CHINESE_STYLES = {
     name: ParagraphStyle(

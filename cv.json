@@ -406,6 +406,25 @@
           "title_zh": "第七届华教杯全国大学生数学竞赛"
         }
       ]
+    },
+    {
+      "title": "Academic Service",
+      "title_zh": "学术服务",
+      "kind": "entries",
+      "entry_spacing": 0,
+      "items": [
+        {
+          "title": "Conference reviewer",
+          "title_zh": "会议审稿",
+          "url": "https://cscwd2027.dailyeliteevents.com.au/",
+          "details": [
+            "30th International Conference on Computer Supported Cooperative Work in Design (CSCWD 2027)."
+          ],
+          "details_zh": [
+            "第30届计算机支持的协同设计国际会议（CSCWD 2027）"
+          ]
+        }
+      ]
     }
   ],
   "closing_note": {
