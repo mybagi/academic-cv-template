@@ -408,20 +408,20 @@
       ]
     },
     {
-      "title": "Academic Service",
-      "title_zh": "学术服务",
+      "title": "Academic Participation",
+      "title_zh": "学术参与",
       "kind": "entries",
       "entry_spacing": 0,
       "items": [
         {
-          "title": "Conference reviewer",
-          "title_zh": "会议审稿",
+          "title": "Conference reviewer · CSCWD 2027",
+          "title_zh": "会议审稿 · CSCWD 2027",
           "url": "https://cscwd2027.dailyeliteevents.com.au/",
           "details": [
-            "30th International Conference on Computer Supported Cooperative Work in Design (CSCWD 2027)."
+            "30th International Conference on Computer Supported Cooperative Work in Design."
           ],
           "details_zh": [
-            "第30届计算机支持的协同设计国际会议（CSCWD 2027）"
+            "第30届计算机支持的协同设计国际会议"
           ]
         }
       ]
